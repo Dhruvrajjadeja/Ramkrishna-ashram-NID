@@ -27,3 +27,16 @@ export const STOPS = [
   s(4, 'Support the Ashrama', 'The last stop before the exit. The QR code is a sample until the Ashrama gives its own link.', [672, 350, 736, 355], [736, 355], ['fund'], { B: { t: 'The last stop before the exit. On the frame, visitors hang a card with a wish for the next hundred years. The QR code is a sample.' } }),
 ];
 export const PICS = [['1-The-Movement', 'The Movement'], ['1-Title-wall', 'Title wall'], ['2-Along-the-panel', 'Along the panel'], ['2-Early-History', 'Early History'], ['2-Paintings', 'Paintings'], ['3-Expansion', 'Expansion'], ['3-Temple-model', 'Temple model'], ['4-Outreach', 'Outreach'], ['4-Screens', 'Screens']];
+
+// Every version gets the next number, in the order it was made. base = folder with its light, walls and pictures
+const NEW = { A: 'Four rooms, each in one deep colour. One large picture in a gilt frame leads on each wall. The others step up and down around it in smaller dark wood frames, and the text grows and shrinks with them.', L: 'Deep, dark walls with nothing framed. One large picture, lit from behind, leads on each wall, and its text stands in front of it. Smaller boxes at different depths gather around it. Black plates speak English, coloured plates speak Gujarati.', B: 'A second concept on the same plan. The rooms stay light, and one brass line runs along the left-hand walls from the entrance to the exit. The drawings rise from a single unbroken line, and the pictures above it grow where the story matters most.' };
+export const SETS = [
+  [1, 'A', '', 'Framed', 'The first one. Every picture framed, in calm, even sizes.'],
+  [2, 'L', '', 'Layered', 'Dark walls with light panels at different depths.'],
+  [3, 'B', '', 'Hundred-foot line', 'Light rooms and one brass line from entrance to exit.'],
+  [4, 'A', 'iteration-2/', 'Framed, big and small', 'One large picture leads each wall. The rest step around it.'],
+  [5, 'L', 'iteration-2/', 'Layered, big and small', 'Large light panels lead, with their text in front.'],
+  [6, 'B', 'iteration-2/', 'Hundred-foot line, big and small', 'Pictures grow where the story matters most.'],
+].map(([n, v, base, name, line]) => ({ n, v, base, name, line, idea: base ? NEW[v] : VERS[v].idea, build: VERS[v].build }));
+// Names in the plan and orbit views. [number, name, name in the hundred-foot line]
+export const WHAT = [[1, 'Painting 1'], [2, 'Concept note'], [3, 'Thanks'], [4, 'The wandering monk'], [5, 'The Ashrama opens'], [6, 'One single panel'], [7, 'Glass case, first books', 'Oak bench'], [8, 'Painting 2'], [9, 'Painting 3'], [10, 'Painting 4'], [11, 'Expansion'], [12, 'Painting 5'], [13, 'New centres'], [14, 'The temple opens'], [15, 'When the water rose'], [16, 'Temple model'], [17, 'Painting 6'], [18, 'Outreach'], [19, 'The road ahead'], [20, '86-inch touchscreen'], [21, 'Two vertical screens'], [22, 'Fundraising, QR code']];
