@@ -1,9 +1,4 @@
 // Stops of the guided tour. Text comes from content/story.js (history text only). cam = [x, z, look x, look z] in plan inches; at = where the object is; art = artwork files for the detail view
-export const VERS = {
-  A: { name: 'Framed', idea: 'Four rooms, each in one deep colour. Every picture has a frame, gilt for the main one on each wall and dark wood for the rest, and they all hang on one line. Text plates sit just below in a darker tone of the wall.', build: 'Painted drywall with a panelled dado, oak veneer floor and track spotlights. All of it can be made by a local workshop.' },
-  L: { name: 'Layered and backlit', idea: 'Deep, dark walls with nothing framed. Pictures sit on boxes at different depths and one in each part is lit from behind. Black plates speak English, coloured plates speak Gujarati, and thin lines divide the themes.', build: 'Printed boxes and plates on spacers, LED panels behind the lit pictures, track spotlights above.' },
-  B: { name: 'The hundred-foot line', idea: 'A second concept on the same plan. The rooms stay light, and one brass line runs along the left-hand walls from the entrance to the exit. The drawings rise from a single unbroken line.', build: 'Thin printed boards, paintings in lit niches, an oak bench in place of the glass case, and a frame where visitors hang a card with a wish.' },
-};
 export const TITLE = { A: 'A-1-The-Movement', L: 'L-2-Along-the-panel', B: 'B-3-Expansion' };
 const Z = [, ['Zone 1, The Movement, 1891–1931', '#b5392b'], ['Zone 2, Early History, 1931–1971', '#5a2476'], ['Zone 3, Expansion, 1971–2010', '#1d278f'], ['Zone 4, Outreach, 2010–present', '#155a50']];
 const s = (z, h, t, cam, at, art, v) => ({ z: Z[z][0], c: Z[z][1], h, t, cam, at, art, v });
@@ -24,19 +19,18 @@ export const STOPS = [
   s(4, 'Outreach', 'Young people, schools, relief in the pandemic, harmony of religions, a quiet room and books on wheels.', [596, 262, 536, 352], [504, 340], ['18', '19']),
   s(4, 'The touchscreen', 'An 86-inch touchscreen, left blank for now. What it shows is still to be decided.', [674, 268, 674, 184], [674, 184]),
   s(4, 'Two vertical screens', 'Two tall screens, left blank for now. What they show is still to be decided.', [664, 290, 736, 292], [736, 292]),
-  s(4, 'Support the Ashrama', 'The last stop before the exit. The QR code is a sample until the Ashrama gives its own link.', [672, 350, 736, 355], [736, 355], ['fund'], { B: { t: 'The last stop before the exit. On the frame, visitors hang a card with a wish for the next hundred years. The QR code is a sample.' } }),
+  s(4, 'Help the cause', 'The last stop before the exit: a graphic panel with a small QR code for giving. The code is a sample until the Ashrama gives its own link.', [630, 338, 736, 355], [736, 355], ['fund'], { B: { cam: [664, 350, 736, 355], t: 'The last stop before the exit. On the frame, visitors hang a card with a wish for the next hundred years. The QR code is a sample.' } }),
 ];
 export const PICS = [['1-The-Movement', 'The Movement'], ['1-Title-wall', 'Title wall'], ['2-Along-the-panel', 'Along the panel'], ['2-Early-History', 'Early History'], ['2-Paintings', 'Paintings'], ['3-Expansion', 'Expansion'], ['3-Temple-model', 'Temple model'], ['4-Outreach', 'Outreach'], ['4-Screens', 'Screens']];
 
-// Every version gets the next number, in the order it was made. base = folder with its light, walls and pictures
-const NEW = { A: 'Four rooms, each in one deep colour. One large picture in a gilt frame leads on each wall. The others step up and down around it in smaller dark wood frames, and the text grows and shrinks with them.', L: 'Deep, dark walls with nothing framed. One large picture, lit from behind, leads on each wall, and its text stands in front of it. Smaller boxes at different depths gather around it. Black plates speak English, coloured plates speak Gujarati.', B: 'A second concept on the same plan. The rooms stay light, and one brass line runs along the left-hand walls from the entrance to the exit. The drawings rise from a single unbroken line, and the pictures above it grow where the story matters most.' };
+// Every iteration gets the next number, in the order it was made. base = folder with its light, walls and pictures. The write-up shows only while it loads
 export const SETS = [
-  [1, 'A', '', 'Framed', 'The first one. Every picture framed, in calm, even sizes.'],
-  [2, 'L', '', 'Layered', 'Dark walls with light panels at different depths.'],
-  [3, 'B', '', 'Hundred-foot line', 'Light rooms and one brass line from entrance to exit.'],
-  [4, 'A', 'iteration-2/', 'Framed, big and small', 'One large picture leads each wall. The rest step around it.'],
-  [5, 'L', 'iteration-2/', 'Layered, big and small', 'Large light panels lead, with their text in front.'],
-  [6, 'B', 'iteration-2/', 'Hundred-foot line, big and small', 'Pictures grow where the story matters most.'],
-].map(([n, v, base, name, line]) => ({ n, v, base, name, line, idea: base ? NEW[v] : VERS[v].idea, build: VERS[v].build }));
-// Names in the plan and orbit views. [number, name, name in the hundred-foot line]
-export const WHAT = [[1, 'Painting 1'], [2, 'Concept note'], [3, 'Thanks'], [4, 'The wandering monk'], [5, 'The Ashrama opens'], [6, 'One single panel'], [7, 'Glass case, first books', 'Oak bench'], [8, 'Painting 2'], [9, 'Painting 3'], [10, 'Painting 4'], [11, 'Expansion'], [12, 'Painting 5'], [13, 'New centres'], [14, 'The temple opens'], [15, 'When the water rose'], [16, 'Temple model'], [17, 'Painting 6'], [18, 'Outreach'], [19, 'The road ahead'], [20, '86-inch touchscreen'], [21, 'Two vertical screens'], [22, 'Fundraising, QR code']];
+  ['A', '', 'The first one. Four rooms in four deep colours, with every picture in a frame.'],
+  ['L', '', 'Dark walls with glowing panels at different depths.'],
+  ['B', '', 'Light rooms and one brass line, from the entrance to the exit.'],
+  ['A', 'iteration-2/', 'The framed rooms again. Now one large picture leads each wall and the rest step around it.'],
+  ['L', 'iteration-2/', 'The glowing panels again. Now one large panel leads each wall, with its text in front.'],
+  ['B', 'iteration-2/', 'The light rooms again. Now the pictures grow where the story matters most.'],
+].map(([v, base, text], i) => ({ n: i + 1, v, base, text }));
+// Names in the plan and orbit views: plain and few, neighbours grouped. [item, name, name in the hundred-foot line, where the name goes in plan]
+export const WHAT = [[1, 'Painting 1'], [2, 'Title wall', null, { at: [140.5, 86], plan: [0, -1], far: 78 }], [4, 'The wandering monk'], [5, 'The Ashrama opens'], [6, 'One single panel'], [7, 'Glass case', 'Oak bench', { plan: [0, -1], far: 4, light: 1 }], [8, 'Painting 2'], [9, 'Painting 3'], [10, 'Painting 4'], [11, 'The first stone'], [12, 'Painting 5'], [13, 'New centres', null, { plan: [0, 1], far: 62 }], [14, 'The temple opens'], [15, 'When the water rose'], [16, 'Temple model', null, { plan: [0, -1], far: 13, light: 1 }], [17, 'Painting 6'], [18, 'The Ashrama today', null, { plan: [1, 0], light: 1 }], [19, 'The road ahead'], [20, 'Touchscreen'], [21, 'Vertical screens'], [22, 'Help the cause']];
