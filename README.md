@@ -6,7 +6,7 @@ A Centenary of Ramakrishna Math, Rajkot: exhibition walkthrough.
 
 A 3D walkthrough of a planned exhibition in four rooms. The iterations are numbered 1 to 7, in the order they were made, and new ones get the next number. Choose one under **Menu, Concepts**.
 
-- **Walk, Orbit, Plan:** always at the top. Orbit cuts the building open on the side you look from. Orbit and plan name every wall, painting and object.
+- **Walk, Orbit, Plan:** always at the top. Orbit cuts the building open on the side you look from. Orbit and plan name every wall, painting and object, and mark the entrance, the exit and the emergency exit with arrows.
 - **Move:** mouse and W A S D on a computer, drag and the circle on a phone.
 - **Double tap or double click:** takes you to that spot, also during the guided tour.
 - **?** shows all the controls. **Menu** has the concepts, the tour, pictures, quality and controls.
