@@ -8,9 +8,9 @@ A 3D walkthrough of a planned exhibition in four rooms. The iterations are numbe
 
 - **Walk, Orbit, Plan:** always at the top. Orbit cuts the building open on the side you look from. Orbit and plan name every wall, painting and object.
 - **Move:** mouse and W A S D on a computer, drag and the circle on a phone.
-- **Double tap or double click:** takes you to that spot.
+- **Double tap or double click:** takes you to that spot, also during the guided tour.
 - **?** shows all the controls. **Menu** has the concepts, the tour, pictures, quality and controls.
 
 Open an iteration directly by its number, for example `#5-walk`, `#5-orbit` or `#5-plan` at the end of the address.
 
-The page is static. `src` holds the source of `app.min.js`; `iteration-2` holds the walls and light of iterations 4 to 6. Text, Gujarati wording, QR codes and some photos are drafts or stand-ins until the Ashrama approves them.
+The page is static. `src` holds the source of the script; `m` holds the light build for phones (`*.pack`); `iteration-2` holds the walls and light of iterations 4 to 6. Text, Gujarati wording, QR codes and some photos are drafts or stand-ins until the Ashrama approves them.
