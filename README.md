@@ -4,7 +4,7 @@ A Centenary of Ramakrishna Math, Rajkot: exhibition walkthrough.
 
 **Open it here: https://dhruvrajjadeja.github.io/Ramkrishna-ashram-NID/**
 
-A 3D walkthrough of a planned exhibition in four rooms. The iterations are numbered 1 to 7, in the order they were made, and new ones get the next number. Choose one under **Menu, Concepts**.
+A 3D walkthrough of a planned exhibition in four rooms. The iterations are numbered 1 to 8, in the order they were made, and new ones get the next number. Choose one under **Menu, Concepts**.
 
 - **Walk, Orbit, Plan:** always at the top. Orbit cuts the building open on the side you look from. Orbit and plan name every wall, painting and object, and mark the entrance, the exit and the emergency exit with arrows.
 - **Move:** mouse and W A S D on a computer, drag and the circle on a phone.
@@ -13,4 +13,4 @@ A 3D walkthrough of a planned exhibition in four rooms. The iterations are numbe
 
 Open an iteration directly by its number, for example `#5-walk`, `#5-orbit` or `#5-plan` at the end of the address.
 
-The page is static. `src` holds the source of the script; `m` holds the light build for phones (`*.pack`); `iteration-2` holds the walls and light of iterations 4 to 6, `iteration-7` those of iteration 7. Text, Gujarati wording, QR codes and some photos are drafts or stand-ins until the Ashrama approves them.
+The page is static. `src` holds the source of the script; `m` holds the light build for phones (`*.pack`); `iteration-2` holds the walls and light of iterations 4 to 6, `iteration-7` and `iteration-8` those of iterations 7 and 8. Text, Gujarati wording, QR codes and some photos are drafts or stand-ins until the Ashrama approves them.
