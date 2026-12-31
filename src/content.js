@@ -24,6 +24,7 @@ export const STOPS = [
 export const PICS = [['1-The-Movement', 'The Movement'], ['1-Title-wall', 'Title wall'], ['2-Along-the-panel', 'Along the panel'], ['2-Early-History', 'Early History'], ['2-Paintings', 'Paintings'], ['3-Expansion', 'Expansion'], ['3-Temple-model', 'Temple model'], ['4-Outreach', 'Outreach'], ['4-Screens', 'Screens']];
 
 // Every iteration gets the next number, in the order it was made. base = folder with its light, walls and pictures. The write-up shows only while it loads
+export const START = 7; // the iteration that opens with the plain link
 export const SETS = [
   ['A', '', 'The first one. Four rooms in four deep colours, with every picture in a frame.'],
   ['L', '', 'Dark walls with glowing panels at different depths.'],
