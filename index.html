@@ -80,6 +80,9 @@ html{touch-action:manipulation}.hintline{color:var(--soft);font-size:15px;margin
 .nm.gate{font:600 16px/1.2 Cinzel,serif;color:#7d1f22;text-transform:uppercase;letter-spacing:.03em}#labels.dots .nm.gate{display:block;font-size:14px;background:#fffaf0e6;border-radius:999px;padding:4px 10px}
 @media(min-width:820px) and (max-width:1320px){.nm{font-size:14.500px}.nm.gate{font-size:15px}}@media(min-width:820px) and (max-width:1100px){.nm{font-size:13px;padding:2px}.nm.gate{font-size:14px}}
 #where kbd{margin:0 0 0 10px;min-width:26px;line-height:24px}@media(pointer:coarse){#where kbd{display:none}}
+.nm,#labels .pt,#labels svg line{transition:opacity .16s}#labels .off{opacity:0;visibility:hidden;transition:opacity .16s,visibility 0s .16s;pointer-events:none}
+/* orbit: names stay readable when the building fills the screen */
+body[data-mode=orbit] .nm::before{content:"";position:absolute;inset:0 -7px;border-radius:999px;background:#dfdcd3e8;z-index:-1}#labels svg line.halo{stroke:#dfdcd3;stroke-width:2.6;stroke-opacity:.62}body[data-mode=orbit] #labels:not(.dots) .pt{box-shadow:0 0 0 1.5px #fffaf0d9}
 </style></head><body data-mode="walk">
 <div id="view"></div><div id="labels" aria-hidden="true"></div><div id="fade"></div><i id="dot"></i>
 <div id="where"><span></span><button data-a="look" hidden>Look closer<kbd>E</kbd></button></div>
@@ -90,4 +93,4 @@ html{touch-action:manipulation}.hintline{color:var(--soft);font-size:15px;margin
 <div id="intro"><img id="i0" alt=""><img id="i1" alt=""><div><h1>A Centenary of Ramakrishna Math, Rajkot</h1><p>The hundred-year story of the Ashrama, told in four rooms. Choose a concept and walk in.</p><h2 class="lab">Concepts</h2><div class="vs" role="group" aria-label="Concepts"></div><div id="load" role="status"><span></span><i class="prog"><b></b></i></div><div class="go" hidden><button class="solid" data-a="walk">Walk in</button><button data-a="tour">Guided tour</button><button data-a="pics">Pictures</button></div></div></div>
 <div id="loading" role="status"><img alt=""><div><h2></h2><p></p><i class="prog"><b></b></i></div></div>
 <div id="pics" class="over" hidden role="dialog" aria-label="Pictures"><div class="pic"><img alt=""></div><footer><div class="pair"><button data-a="pback" class="arr" aria-label="Back" title="Back"><svg viewBox="0 0 24 24"><path d="M19 12H5M11.500 5.500L5 12l6.500 6.500"/></svg></button><button data-a="pnext" class="arr" aria-label="Next" title="Next"><svg viewBox="0 0 24 24"><path d="M5 12h14M12.500 5.500L19 12l-6.500 6.500"/></svg></button></div><p></p><button class="solid" data-a="close">Close</button></footer></div>
-<div id="fail"><p>This browser can’t show 3D. Try an up-to-date Chrome, Edge, Safari or Firefox.</p></div><script>window.BUILD="31 Dec 11:30"</script><script src="app-ca384d34.js"></script></body></html>
+<div id="fail"><p>This browser can’t show 3D. Try an up-to-date Chrome, Edge, Safari or Firefox.</p></div><script>window.BUILD="31 Dec 15:01"</script><script src="app-9fc58aa2.js"></script></body></html>
