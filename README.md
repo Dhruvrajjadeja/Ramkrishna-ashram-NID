@@ -8,7 +8,7 @@ A 3D walkthrough of a planned exhibition in four rooms. The iterations are numbe
 
 - **Walk, Orbit, Plan:** always at the top. Orbit cuts the building open on the side you look from. Orbit and plan name every wall, painting and object, and mark the entrance, the exit and the emergency exit with arrows.
 - **Move:** mouse and W A S D on a computer, drag and the circle on a phone.
-- **Double tap or double click:** takes you to that spot, also during the guided tour.
+- **Click (computer) or double tap (phone):** takes you to that spot, also from orbit and plan and during the guided tour. On a computer, click once more on what is in front of you to see it larger.
 - **?** shows all the controls. **Menu** has the concepts, the tour, pictures, quality and controls.
 
 Open an iteration directly by its number, for example `#5-walk`, `#5-orbit` or `#5-plan` at the end of the address.
