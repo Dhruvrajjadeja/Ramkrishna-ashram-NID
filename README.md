@@ -13,4 +13,4 @@ A 3D walkthrough of a planned exhibition in four rooms. The iterations are numbe
 
 Open an iteration directly by its number, for example `#5-walk`, `#5-orbit` or `#5-plan` at the end of the address.
 
-The page is static. `src` holds the source of the script; `m` holds the light build for phones (`*.pack`); `iteration-2` holds the walls and light of iterations 4 to 6, `iteration-7` and `iteration-8` those of iterations 7 and 8. Text, Gujarati wording, QR codes and some photos are drafts or stand-ins until the Ashrama approves them.
+The page is static. `src` holds the source of the script; `m` holds the light build for phones (`*.pack`); `iteration-2` holds the walls and light of iterations 4 to 6; `iteration-3`, `iteration-7` and `iteration-8` hold those of iterations 3, 7 and 8. Text, Gujarati wording, QR codes and some photos are drafts or stand-ins until the Ashrama approves them.
